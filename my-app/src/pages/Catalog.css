@@ -1,0 +1,91 @@
+.catalog-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.catalog-page h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.filters-bar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search-input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  min-width: 240px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+/* Стилі для сторінки одного товару (ItemPage) */
+.item-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.item-image-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.item-detail-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.item-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.item-info h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.item-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 16px;
+}
+
+.item-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.item-specs p {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.item-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 24px;
+}
