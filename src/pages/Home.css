@@ -1,0 +1,40 @@
+.home-more-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px auto 60px;
+  max-width: 800px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.home-extra-content {
+  margin-top: 24px;
+  padding: 24px;
+  background-color: #f3f4f6;
+  border-radius: 12px;
+  border-left: 4px solid #2563eb;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.home-extra-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.home-extra-content p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
