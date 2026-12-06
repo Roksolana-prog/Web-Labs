@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Mulish", sans-serif;
+  font-weight: 300;
+  color: #7d7987;
+  background-color: #ffffff;
+}
+
+.header,
+main {
+  width: calc(100% - 200px);
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+
+nav a {
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+.btn-download {
+  display: inline-block;
+  padding: 14px 35px;
+  border: 1.5px solid #458ff6;
+  border-radius: 55px;
+  color: #458ff6;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-download:hover {
+  background-color: #458ff6;
+  color: #ffffff;
+}

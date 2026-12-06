@@ -1,0 +1,210 @@
+/* Невеликі ноутбуки */
+
+@media (max-width: 1200px) {
+  .header,
+  main {
+    width: calc(100% - 100px);
+  }
+
+  .nav__list {
+    gap: 20px;
+  }
+
+  .testimonials__card {
+    padding: 50px 40px;
+  }
+
+  .testimonials__body {
+    gap: 30px;
+  }
+
+  .card__content {
+    padding: 20px;
+  }
+}
+
+/* Планшети */
+
+@media (max-width: 900px) {
+  .header,
+  main {
+    width: calc(100% - 60px);
+  }
+
+  .header {
+    padding: 20px 0;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav.active {
+    display: block;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .hero {
+    gap: 30px;
+    padding: 40px 0;
+  }
+
+  .hero__title {
+    font-size: 34px;
+  }
+
+  .articles__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testimonials__body {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .testimonials__quote {
+    max-width: 100%;
+  }
+
+  .footer__container {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+}
+
+/* Телефони */
+
+@media (max-width: 600px) {
+  .header,
+  main {
+    width: calc(100% - 32px);
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero__content {
+    max-width: 100%;
+  }
+
+  .hero__title {
+    font-size: 30px;
+  }
+
+  .hero__divider {
+    margin: 0 auto 25px;
+  }
+
+  .hero__text {
+    max-width: 100%;
+  }
+
+  .hero__image {
+    width: 100%;
+  }
+
+  .articles {
+    padding: 40px 0;
+  }
+
+  .articles__title,
+  .testimonials__title {
+    font-size: 26px;
+  }
+
+  .articles__cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .card__title {
+    font-size: 20px;
+  }
+
+  .testimonials {
+    padding: 30px 0;
+  }
+
+  .testimonials__card {
+    padding: 35px 20px;
+  }
+
+  .testimonials__author {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .avatar-wrap {
+    width: 100px;
+    height: 100px;
+  }
+
+  .testimonials__quote {
+    font-size: 16px;
+  }
+
+  .testimonials__nav {
+    gap: 15px;
+  }
+
+  .footer {
+    padding: 40px 0;
+  }
+
+  .footer__container {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+}
+
+/* Маленькі телефони — 320px */
+
+@media (max-width: 360px) {
+  .header,
+  main {
+    width: calc(100% - 24px);
+  }
+
+  .hero__title {
+    font-size: 26px;
+  }
+
+  .articles__title,
+  .testimonials__title {
+    font-size: 23px;
+  }
+
+  .btn-download {
+    padding: 12px 25px;
+    font-size: 14px;
+  }
+
+  .card__content {
+    padding: 18px;
+  }
+
+  .testimonials__card {
+    padding: 30px 16px;
+  }
+}

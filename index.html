@@ -1,56 +1,181 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>View Page — My Pools</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trafalgar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="js/menu.js" defer></script>
   </head>
+
   <body>
-    <nav class="navbar">
-      <div class="nav-left">
-        <span class="brand-logo">My Pools</span>
-        <a href="index.html" class="nav-btn active">My Pools</a>
-        <a href="create.html" class="nav-btn">Create Pool</a>
-      </div>
-      <div class="nav-right">
-        <input
-          type="text"
-          id="searchInput"
-          class="search-input"
-          placeholder="Search by title / address..."
-        />
-        <button class="btn-outline btn-search" id="searchBtn">Search</button>
-        <button class="btn-outline btn-clear" id="clearBtn">Clear</button>
-      </div>
-    </nav>
+    <header class="header">
+      <nav class="nav" id="navigation" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#" class="nav__link nav__link--active">Home</a></li>
+          <li><a href="#" class="nav__link">Find a doctor</a></li>
+          <li><a href="#apps" class="nav__link">Apps</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#footer" class="nav__link">About us</a></li>
+        </ul>
+      </nav>
 
-    <div class="main-layout">
-      <aside class="sidebar">
-        <h2>Manage pools</h2>
+      <a href="#" class="logo">
+        <span class="logo__circle">T</span>
+        <span class="logo__text">Trafalgar</span>
+      </a>
 
-        <div class="sidebar-row">
-          <span>Sort by the most<br />capacity pools</span>
-          <label class="switch">
-            <input type="checkbox" id="sortSwitch" />
-            <span class="slider"></span>
-          </label>
+      <button
+        class="burger"
+        id="burger"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="apps">
+        <div class="hero__content">
+          <h1 class="hero__title">Download our mobile apps</h1>
+          <div class="hero__divider"></div>
+
+          <p class="hero__text">
+            Our dedicated patient engagement app and web portal allow you to
+            access information instantaneously (no tedious form, long calls, or
+            administrative hassle) and securely
+          </p>
+
+          <a href="#" class="btn-download">Download &darr;</a>
         </div>
 
-        <div class="count-section">
-          <div class="count-title">Count total water volume:</div>
-          <button class="btn-count" id="countBtn">Count</button>
-          <div class="total-row">
-            <span>Total volume:</span>
-            <span class="total-val" id="totalValueSpan">0 L</span>
+        <div class="hero__image">
+          <img src="hero-img.png" alt="Download apps illustration" />
+        </div>
+      </section>
+
+      <section class="articles" id="articles">
+        <div class="articles__header">
+          <h2 class="articles__title">Check out our latest article</h2>
+          <div class="articles__divider"></div>
+        </div>
+
+        <div class="articles__cards">
+          <article class="card">
+            <img src="article1.png" alt="Laboratory test" class="card__img" />
+            <div class="card__content">
+              <h3 class="card__title">
+                Disease detection, check up in the laboratory
+              </h3>
+              <p class="card__text">
+                In this case, the role of the health laboratory is very
+                important to do a disease detection...
+              </p>
+              <a href="#" class="card__link">Read more &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="article2.png" alt="Herbal medicines" class="card__img" />
+            <div class="card__content">
+              <h3 class="card__title">
+                Herbal medicines that are safe for consumption
+              </h3>
+              <p class="card__text">
+                Herbal medicine is very widely used at this time because of its
+                very good for your health...
+              </p>
+              <a href="#" class="card__link">Read more &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="article3.png" alt="Natural care" class="card__img" />
+            <div class="card__content">
+              <h3 class="card__title">Natural care for healthy facial skin</h3>
+              <p class="card__text">
+                A healthy lifestyle should start from now and also for your skin
+                health. There are some...
+              </p>
+              <a href="#" class="card__link">Read more &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="articles__btn-box">
+          <a href="#" class="btn-download">View all</a>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="testimonials__card">
+          <h2 class="testimonials__title">What our customer are saying</h2>
+
+          <div class="testimonials__divider"></div>
+
+          <div class="testimonials__body">
+            <div class="testimonials__author">
+              <div class="avatar-wrap">
+                <img
+                  src="customer.png"
+                  alt="Edward Newgate"
+                  class="testimonials__avatar"
+                />
+              </div>
+
+              <div class="testimonials__info">
+                <h4 class="testimonials__name">Edward Newgate</h4>
+                <span class="testimonials__role">Founder Circle</span>
+              </div>
+            </div>
+
+            <p class="testimonials__quote">
+              “Our dedicated patient engagement app and web portal allow you to
+              access information instantaneously (no tedious form, long calls,
+              or administrative hassle) and securely”
+            </p>
           </div>
         </div>
-      </aside>
 
-      <main class="cards-area">
-        <div class="cards-grid" id="poolsContainer"></div>
-      </main>
-    </div>
+        <div class="testimonials__nav">
+          <button class="arrow-btn" aria-label="Previous">&larr;</button>
 
-    <script type="module" src="js/app.js"></script>
+          <div class="dots">
+            <span class="dot dot--active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+
+          <button class="arrow-btn" aria-label="Next">&rarr;</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="footer__container">
+        <a href="#" class="logo footer__logo">
+          <span class="logo_icon logo_icon--footer">T</span>
+          <span class="logo_text footer__logo-text">Trafalgar</span>
+        </a>
+
+        <h4 class="footer__title">Company</h4>
+        <h4 class="footer__title">Region</h4>
+        <h4 class="footer__title">Help</h4>
+      </div>
+    </footer>
   </body>
 </html>
