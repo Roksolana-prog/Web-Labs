@@ -1,0 +1,468 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  color: #7d7987;
+  padding: 0 100px; 
+}
+
+body {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 300;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+nav a {
+  font-weight: 400;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.nav__list {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #7d7987;
+  font-size: 16px;
+}
+
+.nav__link--active {
+  color: #1f1534;
+  font-weight: bold;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo__circle {
+  width: 36px;
+  height: 36px;
+  background-color: #458ff6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.logo__text {
+  font-size: 20px;
+   
+  font-weight: bold;
+  color: #233348;
+}
+
+
+
+/* Hero-секція: ставимо текст зліва, картинку справа */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 0;
+  gap: 50px;
+}
+
+/* Обмежуємо ширину лівого тексту */
+.hero__content {
+  max-width: 450px;
+}
+
+.hero__title {
+  font-size: 40px;
+  line-height: 1.2;
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+/* Маленька сіра/чорна горизонтальна риска під заголовком */
+.hero__divider {
+  width: 56px;
+  height: 2px;
+  background-color: #000000;
+  margin-bottom: 25px;
+  border-radius: 5px;
+}
+
+.hero__text {
+  font-size: 16px;
+  max-width: 370px;
+  line-height: 1.6;
+  color: #7d7987;
+  margin-bottom: 35px;
+}
+
+/* Кнопка "Download" із заокругленими кутами */
+.btn-download {
+  display: inline-block;
+  padding: 14px 35px;
+  border: 1.5px solid #458ff6;
+  border-radius: 55px;
+  color: #458ff6;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-download:hover {
+  background-color: #458ff6;
+  color: #ffffff;
+}
+
+/* Адаптація картинки за розміром */
+.hero__image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero__image {
+  position: relative;
+}
+
+.dots--right {
+  left: 94%;
+  top: 89%;
+}
+
+
+/* Секція статей */
+.articles {
+  padding: 80px 0;
+}
+
+/* Заголовок по центру */
+.articles__header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.articles__title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.articles__divider {
+  width: 56px;
+  height: 2px;
+  background-color: #000000;
+  margin: 0 auto;
+  border-radius: 5px;
+}
+
+/* Рядок із трьома картками */
+.articles__cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+/* Окрема картка */
+.card {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden; /* обрізає кути картинки по радіусу картки */
+  box-shadow: 10px 40px 50px rgba(229, 233, 246, 0.4);
+}
+
+.card__img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* картинка акуратно заповнює свій блок без деформації */
+  display: block;
+}
+
+.card__content {
+  padding: 25px 30px 35px 30px;
+}
+
+.card__title {
+  font-size: 21px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.card__text {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #7d7987;
+  margin-bottom: 25px;
+}
+
+.card__link {
+  text-decoration: none;
+  color: #458ff6;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Кнопка "View all" по центру */
+.articles__btn-box {
+  text-align: center;
+}
+
+
+
+
+
+/* 1. Обмежуємо ширину всієї секції, щоб вона не розтягувалася на весь екран */
+.testimonials {
+  padding: 60px 0;
+  max-width: 1120px;
+  margin: 0 auto; /* вирівнює плашку строго по центру */
+}
+
+/* 2. Картка відгуку */
+.testimonials__card {
+  background: linear-gradient(208.18deg, #67c3f3 9.05%, #5a98f2 76.74%);
+  border-radius: 24px;
+  padding: 64px 90px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.testimonials__title {
+  font-family: 'Mulish', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.testimonials__divider {
+  width: 56px;
+  height: 2px;
+  background-color: #ffffff;
+  margin: 0 auto 50px auto;
+  border-radius: 5px;
+}
+
+/* 3. Рядок з автором і цитатою */
+.testimonials__body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  gap: 50px;
+}
+
+/* 4. Блок автора (задаємо ширше місце, щоб ім'я було в один рядок) */
+.testimonials__author {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-shrink: 0;   /* забороняє браузеру стискати аватарку та ім'я */
+}
+
+
+.avatar-wrap {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonials__avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1.6);
+  display: block;
+}
+
+.testimonials__name {
+  font-family: 'Mulish', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  white-space: nowrap; /* тримає Edward Newgate строго в один рядок */
+  margin-bottom: 6px;
+}
+
+.testimonials__role {
+  font-family: 'Mulish', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
+  white-space: nowrap;
+}
+
+/* 6. Текст цитати */
+.testimonials__quote {
+  font-family: 'Mulish', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 420px; /* переносить текст на 4 гарні рядки, як у макеті */
+}
+
+/* Вирівнювання стрілок і крапок по центру */
+.testimonials__nav {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 30px;
+  margin-top: 40px;
+  width: 100%;
+}
+
+/* Оформлення стрілочок */
+.arrow-btn {
+  background: transparent;
+  border: none;
+  font-size: 32px;
+  line-height: 1;
+  color: #5a98f2;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+/* Блок із крапками */
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #5a98f2;
+  opacity: 0.3;
+}
+
+.dot--active {
+  opacity: 1;
+  width: 12px;
+  height: 12px;
+}
+
+/* Футер на всю ширину з правильними відступами */
+.footer {
+  background: linear-gradient(183.41deg, #67c3f3 -8.57%, #5a98f2 82.96%);
+  padding: 115px 0 100px 0;
+  margin: 0 -80px;
+  color: #ffffff;
+}
+
+.footer__container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 0 20px;
+}
+
+/* Ліва колонка з описом */
+.footer__about {
+  max-width: 390px;
+}
+
+/* Логотип: рівний білий кружечок із синьою літерою T */
+.footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 22px;
+}
+
+.logo_icon--footer {
+  width: 41px;
+  height: 41px;
+  min-width: 41px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #5a98f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.footer {
+  background: linear-gradient(183.41deg, #67c3f3 -8.57%, #5a98f2 82.96%);
+  padding: 60px 0;
+  margin: 0 -80px;
+}
+
+.footer__container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo_icon--footer {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #5a98f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.footer__logo-text {
+  font-family: 'Mulish', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.footer__title {
+  font-family: 'Mulish', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
