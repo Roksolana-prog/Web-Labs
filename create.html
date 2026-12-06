@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Create Page — Create Pool</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-left">
+        <span class="brand-logo">My Pools</span>
+        <a href="index.html" class="nav-btn">My Pools</a>
+        <a href="create.html" class="nav-btn active">Create Pool</a>
+      </div>
+    </nav>
+
+    <div class="form-page-container">
+      <h1 class="form-page-title">Create pool</h1>
+
+      <form id="createForm" class="styled-form" novalidate>
+        <div class="form-group">
+          <label for="addressInput">Title / Address</label>
+          <input
+            type="text"
+            id="addressInput"
+            placeholder="Text..."
+            required
+            minlength="5"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="descInput">Description</label>
+          <textarea
+            id="descInput"
+            placeholder="Description of the pool..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="volumeInput">Water volume (Liters)</label>
+          <input
+            type="number"
+            id="volumeInput"
+            placeholder="Enter water volume..."
+            min="1000"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="visitorsInput">Max visitors count</label>
+          <input
+            type="number"
+            id="visitorsInput"
+            placeholder="Enter visitors count..."
+            min="1"
+            max="1500"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="typeInput">Pool Type</label>
+          <select id="typeInput">
+            <option value="" disabled selected>Select pool type...</option>
+            <option value="Sport">Sport</option>
+            <option value="Wellness">Wellness</option>
+            <option value="Children">Children</option>
+            <option value="Open-air">Open-air</option>
+            <option value="Spa">Spa</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-submit-form">Submit</button>
+      </form>
+    </div>
+
+    <div class="alert-banner" id="errorAlert">
+      <div>
+        <strong>Oh snap!</strong>
+        <span id="alertMsg"
+          >Change a few things up and try submitting again.</span
+        >
+      </div>
+      <button class="close-alert" id="closeAlertBtn">×</button>
+    </div>
+
+    <script type="module" src="js/create.js"></script>
+  </body>
+</html>
