@@ -1,0 +1,15 @@
+.custom-select {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #374151;
+  outline: none;
+  cursor: pointer;
+  min-width: 160px;
+}
+
+.custom-select:focus {
+  border-color: #2563eb;
+}

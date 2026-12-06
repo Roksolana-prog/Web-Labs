@@ -1,0 +1,25 @@
+import React from "react";
+import PrimaryButton from "../UI/PrimaryButton";
+import "./Card.css";
+
+const Card = ({ title, description, image, price }) => {
+  return (
+    <div className="card-item">
+      <div className="card-item__img-box">
+        <img src={image} alt={title} className="card-item__img" />
+      </div>
+
+      <h3 className="card-item__title">{title}</h3>
+
+      <p className="card-item__desc">{description}</p>
+
+      {price && <p className="card-item__price">${price}</p>}
+
+      <div className="card-item__btn-box">
+        <PrimaryButton>View more</PrimaryButton>
+      </div>
+    </div>
+  );
+};
+
+export default Card;
